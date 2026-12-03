@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Abroad Buddy",
-    "slug": "abroad-buddy",
+    "name": "Homigo",
+    "slug": "homigo",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
-    "ios": { "supportsTablet": true, "bundleIdentifier": "com.abroadbuddy.app" },
-    "android": { "package": "com.abroadbuddy.app" }
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.homigo.app" },
+    "android": { "package": "com.homigo.app" }
   }
 }

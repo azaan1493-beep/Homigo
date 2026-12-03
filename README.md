@@ -1,6 +1,6 @@
-# Abroad Buddy
+# Homigo
 
-An AI student buddy app for international students. Pick a country and chat with that country's buddy, who helps with cheap food, student deals, making friends, transport, paperwork, part-time work rules, culture and emergencies.
+Your local friend abroad. An AI student buddy app for international students. Pick a country and chat with that country's buddy, who helps with cheap food, student deals, making friends, transport, paperwork, part-time work rules, culture and emergencies.
 
 | Country | Buddy | Country | Buddy |
 |---|---|---|---|

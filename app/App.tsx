@@ -31,12 +31,12 @@ function Main() {
   const [saved, setSaved] = useState<Saved>({ chats: {}, cities: {} });
 
   useEffect(() => {
-    AsyncStorage.getItem("abroadBuddy").then((s) => s && setSaved(JSON.parse(s))).catch(() => {});
+    AsyncStorage.getItem("homigo").then((s) => s && setSaved(JSON.parse(s))).catch(() => {});
   }, []);
   const update = (fn: (s: Saved) => Saved) =>
     setSaved((prev) => {
       const next = fn(prev);
-      AsyncStorage.setItem("abroadBuddy", JSON.stringify(next)).catch(() => {});
+      AsyncStorage.setItem("homigo", JSON.stringify(next)).catch(() => {});
       return next;
     });
 
@@ -60,7 +60,7 @@ function Picker({ t, saved, onPick }: { t: typeof light; saved: Saved; onPick: (
       contentContainerStyle={{ padding: 16, gap: 10 }}
       ListHeaderComponent={
         <View style={{ marginBottom: 12 }}>
-          <Text style={[s.title, { color: t.ink }]}>Abroad Buddy</Text>
+          <Text style={[s.title, { color: t.ink }]}>Homigo</Text>
           <Text style={{ color: t.muted, fontSize: 15, marginTop: 4 }}>
             Pick where you're studying. Each country has its own local AI buddy for food, deals, friends and everything else.
           </Text>

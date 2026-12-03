@@ -1,4 +1,4 @@
-// Abroad Buddy API: the phone app sends a chat here, this server asks Claude.
+// Homigo API: the phone app sends a chat here, this server asks Claude.
 // Keeping the API key on the server means it is never shipped inside the app.
 import http from "node:http";
 import Anthropic from "@anthropic-ai/sdk";
@@ -79,4 +79,4 @@ http
       send(res, err.status || 500, { error: err.message || "Server error" });
     }
   })
-  .listen(PORT, () => console.log(`Abroad Buddy server on http://localhost:${PORT}`));
+  .listen(PORT, () => console.log(`Homigo server on http://localhost:${PORT}`));
