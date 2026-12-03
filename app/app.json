@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Abroad Buddy",
+    "slug": "abroad-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.abroadbuddy.app" },
+    "android": { "package": "com.abroadbuddy.app" }
+  }
+}
