@@ -3,6 +3,7 @@ import {
   ActivityIndicator, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView,
   StyleSheet, Text, TextInput, useColorScheme, View,
 } from "react-native";
+import type { ScrollViewInstance } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -95,7 +96,7 @@ function Chat({ t, b, saved, update, onBack }: {
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const list = useRef<ScrollView>(null);
+  const list = useRef<ScrollViewInstance>(null);
   const city = saved.cities[b.code] ?? "";
 
   const setMsgs = (m: Msg[]) => update((st) => ({ ...st, chats: { ...st.chats, [b.code]: m } }));

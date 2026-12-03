@@ -7,7 +7,7 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "*"
+    "@anthropic-ai/sdk": "^1.16.0"
   },
   "engines": {
     "node": ">=20"
